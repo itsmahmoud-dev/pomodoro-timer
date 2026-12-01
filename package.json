@@ -1,0 +1,25 @@
+{
+  "name": "pomodoro-timer",
+  "module": "index.ts",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "pomodoro": "bin/pomodoro"
+  },
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "build": "bun build src/index.ts --outdir build --target bun",
+    "start": "bun run build/index.js"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.2.17"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@types/blessed": "^0.1.27",
+    "neo-blessed": "^0.2.0"
+  }
+}
